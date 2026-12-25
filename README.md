@@ -1,2 +1,0 @@
-# blueroom-skiss
-Skiss

@@ -1,0 +1,32 @@
+Alla bilder är Blueroom Recovery AB:s egna fotografier, hämtade 2026-12-25 från deras CDN (blueroomrecovery.se/wp-content/uploads/).
+Används bara i den här skissen som visas för Blueroom Recovery AB.
+
+blueroom.*        raw/blueroom.webp              Mottagningen, det blå rummet
+samtal.*          raw/DSC8740.jpg                Mathias Winge i samtal (beskuren 4:5)
+bank.*            raw/DSC9044.jpg                Mathias och klient på bänk utomhus (beskuren 4:5, överkant bort)
+buddha.*          raw/DSC9069.jpg                Buddha-tavlan i rummet (4:5)
+ljus.*            raw/ljus.webp                  Ljus i ljusstake (4:5)
+bocker.*          raw/Bocker-vid-ljus.webp       Dagliga reflexioner, böcker och ljuslyktor (4:5)
+palmblad.*        raw/Palmblad-closeup.webp      Mässingsblad mot blå vägg
+mathias-winge.*   raw/Mathias-Winge-1.webp       Porträtt (4:5, sat 0.92)
+henrik-englund.*  raw/henrik-englund.webp        Porträtt
+jessica-mclellan.* raw/jessica-mclellan.webp     Porträtt
+marcus-takanen.*  raw/marcus-takanen.webp        Porträtt
+erik-zettby.*     raw/erik-zettby.webp           Porträtt
+pekka-taalamo.*   raw/pekka.webp                 Porträtt
+karl-wiren.*      raw/Karl-Viren.webp            Porträtt
+jakob-wadman.*    raw/Jakob-Wadman.webp          Porträtt
+logo-white.png    raw/blueroomrecovery-logo.webp Logotyp, original (vit)
+logo-navy.png     raw/blueroomrecovery-logo.webp Logotyp omfärgad till #15263F
+
+Inte använda (stock): AA.jpeg, kvinna-vid-brygga.webp, Kvinna-med-mask.jpeg, Tips-Hero.webp
+
+Tillagt i v2:
+samtal-wide.*     raw/DSC8740.jpg                Liggande original för citatbandet
+blueroom-blur.jpg raw/blueroom.webp              Nedskalad och oskarp, bakgrund i grundarkort och CTA-kort
+palmblad-45.*     raw/Palmblad-closeup.webp      4:5 för bildremsan
+
+Tillagt i omgång 3:
+blueroom.*  lätt skärpning (unsharp 1.4 / 55 %), ny export
+rum-a.*, rum-b.*  raw/blueroom.webp  två 4:5-beskärningar av rummet
+bank.*  raw/DSC9044.jpg  mättnad 0.84
