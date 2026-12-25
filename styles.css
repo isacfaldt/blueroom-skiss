@@ -1036,3 +1036,149 @@ a.inline:hover { color: var(--guld); }
   .map__zoom { right: 12px; bottom: 12px; }
   .map__attr { right: 12px; bottom: auto; top: 12px; }
 }
+
+/* ========== Round 3: navy header, larger logo, hero line, proportions, team, reviews, hover ========== */
+
+/* Header after scroll and on subpages: navy with the white script logo, as on his own site */
+.header.is-solid, .header.is-static { background: var(--navy); color: var(--papper); height: 76px; border-bottom-color: transparent; }
+.header.is-solid .pill--light, .header.is-static .pill--light, .header.menu-open .pill--light { background: var(--papper); color: var(--navy); }
+.header.is-solid .pill--light:hover, .header.is-static .pill--light:hover { background: var(--sand); }
+.header.menu-open { background: var(--navy); color: var(--papper); border-bottom-color: transparent; }
+.header__logo img { width: 240px; }
+.chero { padding-top: 76px; }
+@media (max-width: 1400px) { .header__logo img { width: 190px; } }
+@media (max-width: 1240px) { .header__nav { gap: 12px; } .header__nav a { letter-spacing: 0.08em; } .header__logo img { width: 170px; } }
+@media (max-width: 1160px) { .header__logo img { width: 130px; } }
+@media (max-width: 1100px) { .header__logo img { width: 220px; } }
+@media (max-width: 860px) {
+  .header.is-solid, .header.is-static { height: 64px; }
+  .header__in { grid-template-columns: auto 1fr auto; }
+  .header__logo { justify-self: start; margin-left: 10px; }
+  .header__logo img { width: 150px; }
+  .chero { padding-top: 64px; }
+}
+
+/* Hero: the opening line sits above the wordmark, on the dark floor, not on the ceiling */
+.hero__top {
+  top: auto;
+  left: var(--gutter);
+  right: auto;
+  margin: 0;
+  text-align: left;
+  max-width: 24em;
+  bottom: calc(40px + clamp(76px, 11.5vw, 172px) * 0.92 + 26px);
+}
+@media (max-width: 860px) {
+  .hero__top { top: auto; max-width: 17em; bottom: calc(32px + 76px * 0.92 * 2 + 18px); }
+}
+
+/* Two-column sections: closer to the centre line, wider measure, like the reference */
+.twocol__text { padding: 44px 56px 64px 40px; }
+.twocol__text--flow { padding-left: 64px; }
+.twocol__text--acc { padding-bottom: 0; }
+.twocol__text h2 { max-width: 15em; }
+.twocol__text .ingress { max-width: 36em; font-size: 20px; }
+.twocol__text--flow .prose { max-width: 36em; font-size: 20px; }
+.twocol__text .acc { margin: 0 -32px 0 -40px; }
+.twocol__text .acc summary, .twocol__text .acc .acc__body { padding-left: 40px; padding-right: 32px; }
+.acc__body p { max-width: 46em; }
+@media (max-width: 1024px) {
+  .twocol__text { padding: 40px 32px 56px; }
+  .twocol__text--flow { padding-left: 32px; }
+  .twocol__text--acc { padding-bottom: 0; }
+  .twocol__text .acc { margin: 0 -32px; }
+  .twocol__text .acc summary, .twocol__text .acc .acc__body { padding-left: 32px; padding-right: 32px; }
+}
+@media (max-width: 860px) {
+  .twocol__text, .twocol__text--flow { padding: 40px var(--gutter) 56px; }
+  .twocol__text--acc { padding-bottom: 0; }
+  .twocol__text .ingress, .twocol__text--flow .prose { font-size: 17px; }
+  .twocol__text .acc { margin: 0 calc(-1 * var(--gutter)); }
+  .twocol__text .acc summary, .twocol__text .acc .acc__body { padding-left: var(--gutter); padding-right: var(--gutter); }
+}
+
+/* Values: hovered word steps forward, the others step back. Centred pill under */
+.values__more { text-align: center; margin-top: 72px; }
+.value { transition: opacity 0.3s, border-color 0.3s; }
+@media (hover: hover) {
+  .values__grid:hover .value { opacity: 0.5; }
+  .values__grid:hover .value:hover { opacity: 1; border-top-color: var(--navy); }
+}
+
+/* Team: larger 2:3 cards, image eases in on hover */
+.carousel__card { flex: 0 0 31vw; aspect-ratio: 2 / 3; }
+.carousel__card img { object-position: 50% 30%; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+.carousel__tag { top: 28px; left: 28px; font-size: 12px; padding: 9px 14px; }
+.carousel__cap { left: 28px; right: 28px; bottom: 34px; }
+.carousel__role { font-size: 13px; margin-bottom: 8px; }
+.carousel__name { font-size: clamp(30px, 2.8vw, 42px); }
+@media (hover: hover) { .carousel__card:hover img { transform: scale(1.04); } }
+@media (max-width: 1024px) { .carousel__card { flex-basis: 42vw; } }
+@media (max-width: 860px) {
+  .carousel__card { flex-basis: 78vw; }
+  .carousel__tag { top: 20px; left: 20px; }
+  .carousel__cap { left: 20px; right: 20px; bottom: 24px; }
+  .carousel__name { font-size: 28px; }
+}
+
+/* Reviews: a band in light gold with large cards you can drag, arrows bottom left */
+.reviews { background: var(--guld-ljus); padding: 104px 0 88px; }
+.reviews__head { padding: 0 var(--gutter); margin-bottom: 64px; }
+.reviews__head h2 { font-size: clamp(36px, 3.6vw, 54px); line-height: 1.05; letter-spacing: -0.015em; max-width: 16em; }
+.reviews__track {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: var(--gutter);
+  scrollbar-width: none;
+  cursor: grab;
+}
+.reviews__track::-webkit-scrollbar { display: none; }
+.reviews__track.is-drag { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+.review {
+  flex: 0 0 min(58vw, 840px);
+  min-height: 300px;
+  padding: 56px 60px;
+  background: color-mix(in srgb, var(--guld) 30%, var(--guld-ljus));
+  scroll-snap-align: start;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.review:first-child { min-height: 420px; }
+.review .serif { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.22; max-width: 22em; }
+.review footer { font-size: 14px; }
+@media (hover: hover) { .review:hover { transform: translateY(-4px); } }
+.carousel__nav--left { justify-content: flex-start; padding-top: 40px; }
+@media (max-width: 860px) {
+  .reviews { padding: 72px 0 64px; }
+  .reviews__head { margin-bottom: 40px; }
+  .review { flex-basis: 84vw; padding: 32px 28px; min-height: 240px; }
+  .review:first-child { min-height: 320px; }
+  .review .serif { font-size: 22px; }
+}
+
+/* Image strip: the column under the pointer widens, the others give way (0.5 s, as measured on the reference) */
+@media (hover: hover) and (min-width: 861px) {
+  .strip { display: flex; }
+  .strip a { flex: 1 1 0; min-width: 0; transition: flex-grow 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+  .strip a:hover { flex-grow: 1.55; }
+}
+
+/* CTA card: lifts a little under the pointer, the blurred room drifts */
+.cta .darkcard__bg { transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
+.cta.is-in { transition: opacity 0.6s ease, transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+@media (hover: hover) {
+  .cta.is-in:hover { transform: translateY(-8px); }
+  .cta:hover .darkcard__bg { transform: scale(1.3); }
+}
+
+/* Step images on the subpage ease in on hover */
+.zz__media .imgr.is-in img { transition: opacity 0.9s ease, transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+@media (hover: hover) { .zz__media .imgr.is-in:hover img { transform: scale(1.03); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .strip a, .carousel__card img, .review, .cta, .cta.is-in, .cta .darkcard__bg, .value, .zz__media .imgr.is-in img { transition: none; }
+  .cta.is-in:hover, .review:hover, .carousel__card:hover img, .zz__media .imgr.is-in:hover img { transform: none; }
+}

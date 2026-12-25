@@ -147,12 +147,14 @@
 
   /* Carousel: arrows scroll one card, drag with mouse */
   document.querySelectorAll('[data-carousel]').forEach(function (wrapEl) {
-    var track = wrapEl.querySelector('.carousel__track');
+    var track = wrapEl.querySelector('[data-track]');
+    if (!track) return;
     var prev = wrapEl.querySelector('[data-prev]');
     var next = wrapEl.querySelector('[data-next]');
     function step() {
-      var card = track.querySelector('.carousel__card');
-      return card ? card.getBoundingClientRect().width + 8 : 300;
+      var card = track.firstElementChild;
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return card ? card.getBoundingClientRect().width + gap : 300;
     }
     if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
     if (next) next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
