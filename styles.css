@@ -1,8 +1,8 @@
 @import url('fonts/fonts.css');
 
 :root {
-  --papper: #F6F2EB;
-  --papper-2: #EFE9DF;
+  --papper: #FAF6EE;
+  --papper-2: #F3EDDA;
   --navy: #15263F;
   --navy-2: #1E3450;
   --guld: #CBAB67;
@@ -11,7 +11,7 @@
   --black: #1B1F26;
   --mute: #6B6F76;
   --hair: #DED7CB;
-  --hair-dark: rgba(246, 242, 235, 0.18);
+  --hair-dark: rgba(250, 246, 238, 0.18);
   --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --sans: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
   --w: 1280px;
