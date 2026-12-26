@@ -1,4 +1,4 @@
-@import url('fonts/fonts.css?v=6');
+@import url('fonts/fonts.css?v=7');
 
 :root {
   --papper: #FAF6EE;
@@ -12,9 +12,8 @@
   --mute: #6B6F76;
   --hair: #DED7CB;
   --hair-dark: rgba(250, 246, 238, 0.18);
-  --serif: 'Hedvig Letters Serif', Georgia, 'Times New Roman', serif;
-  --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
-  --mark: clamp(60px, 10.6vw, 220px);
+  --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --sans: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
   --w: 1280px;
   --gutter: 24px;
   --sec: 128px;
@@ -28,7 +27,7 @@ body {
   background: var(--papper);
   color: var(--black);
   font-family: var(--sans);
-  font-weight: 300;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -299,8 +298,8 @@ body.menu-open { overflow: hidden; }
   bottom: 40px;
   z-index: 2;
   font-family: var(--serif);
-  font-size: var(--mark);
-  line-height: 1;
+  font-size: clamp(76px, 11.5vw, 172px);
+  line-height: 0.92;
   letter-spacing: -0.02em;
   color: var(--papper);
   margin: 0;
@@ -346,8 +345,8 @@ body.menu-open { overflow: hidden; }
   min-height: calc(100vh - 80px);
 }
 .twocol__text .kicker { margin-bottom: 28px; }
-/* Hedvig Letters Serif is wide and has a tall x-height: sizes are set lower than a narrow serif would need */
-.twocol__text h2 { font-size: clamp(34px, 3.5vw, 52px); line-height: 1.08; letter-spacing: -0.015em; max-width: 13em; }
+/* Instrument Serif is narrow: it needs more size than the reference serif to carry the same weight */
+.twocol__text h2 { font-size: clamp(40px, 4.2vw, 62px); line-height: 1.02; letter-spacing: -0.015em; max-width: 12em; }
 .twocol__text .ingress { margin-top: clamp(80px, 20vh, 240px); margin-bottom: 48px; max-width: 30em; font-size: 19px; line-height: 1.5; color: var(--navy); }
 
 /* ---------- Accordion ---------- */
@@ -433,7 +432,7 @@ body.menu-open { overflow: hidden; }
 /* Horizontal, full width (sa-gar-det-till.html). Vertical again under 860 px */
 .timeline--h { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 32px; }
 .timeline--h .timeline__line { left: 4px; top: 67px; width: calc(100% - 4px); height: 2px; }
-.timeline--h .timeline__num { font-size: clamp(24px, 2.3vw, 34px); height: 40px; display: flex; align-items: flex-end; margin-bottom: 0; white-space: nowrap; }
+.timeline--h .timeline__num { font-size: clamp(28px, 2.7vw, 40px); height: 40px; display: flex; align-items: flex-end; margin-bottom: 0; white-space: nowrap; }
 .timeline--h .timeline__dot { left: 0; top: 64px; }
 .timeline--h .timeline__title { margin-top: 60px; }
 .timeline--h .timeline__stop p { font-size: 14px; }
@@ -512,7 +511,7 @@ body.menu-open { overflow: hidden; }
 .team { padding: var(--sec) 0 96px; }
 .team__head { text-align: center; padding: 0 var(--gutter); }
 .team__head .kicker { margin-bottom: 24px; }
-.team__head h2 { font-size: 46px; max-width: 18em; margin: 0 auto 24px; text-wrap: balance; }
+.team__head h2 { font-size: 52px; max-width: 16em; margin: 0 auto 24px; }
 .team__head p { max-width: 34em; margin: 0 auto 28px; }
 .carousel { margin-top: 72px; }
 .carousel__track {
@@ -887,7 +886,7 @@ a.inline:hover { color: var(--guld); }
   .twocol__text { padding: 48px 40px; }
 }
 @media (max-width: 860px) {
-  :root { --gutter: 16px; --sec: 72px; --header-h: 64px; --mark: clamp(56px, 19.5vw, 150px); }
+  :root { --gutter: 16px; --sec: 72px; --header-h: 64px; }
   h2 { font-size: 32px; }
   .menu { padding-top: calc(var(--header-h) + 32px); overflow-y: auto; }
   .menu__in { grid-template-columns: 1fr; gap: 40px; height: auto; }
@@ -978,7 +977,7 @@ a.inline:hover { color: var(--guld); }
   .stories__head { padding-left: var(--gutter); }
 }
 @media (max-width: 860px) {
-  .twocol__text h2 { font-size: 31px; }
+  .twocol__text h2 { font-size: 36px; }
   .twocol__text .ingress { font-size: 17px; margin-top: 28px; margin-bottom: 36px; }
   .twocol__text--flow .prose { font-size: 17px; }
   .twocol__text .acc { margin: 0 calc(-1 * var(--gutter)); }
@@ -1067,10 +1066,10 @@ a.inline:hover { color: var(--guld); }
   margin: 0;
   text-align: left;
   max-width: 24em;
-  bottom: calc(40px + var(--mark) + 20px);
+  bottom: calc(40px + clamp(76px, 11.5vw, 172px) * 0.92 + 26px);
 }
 @media (max-width: 860px) {
-  .hero__top { top: auto; max-width: 17em; bottom: calc(32px + var(--mark) * 2 + 16px); }
+  .hero__top { top: auto; max-width: 17em; bottom: calc(32px + 76px * 0.92 * 2 + 18px); }
 }
 
 /* Two-column sections: closer to the centre line, wider measure, like the reference */
@@ -1112,7 +1111,7 @@ a.inline:hover { color: var(--guld); }
 .carousel__tag { top: 28px; left: 28px; font-size: 12px; padding: 9px 14px; }
 .carousel__cap { left: 28px; right: 28px; bottom: 34px; }
 .carousel__role { font-size: 13px; margin-bottom: 8px; }
-.carousel__name { font-size: clamp(26px, 2.4vw, 36px); }
+.carousel__name { font-size: clamp(30px, 2.8vw, 42px); }
 @media (hover: hover) { .carousel__card:hover img { transform: scale(1.04); } }
 @media (max-width: 1024px) { .carousel__card { flex-basis: 42vw; } }
 @media (max-width: 860px) {
