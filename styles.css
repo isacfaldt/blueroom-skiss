@@ -622,27 +622,32 @@ body.menu-open { overflow: hidden; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  height: 56px;
-  min-width: 460px;
-  padding: 8px 8px 8px 24px;
+  gap: 32px;
+  height: 68px;
+  min-width: 500px;
+  padding: 10px 10px 10px 26px;
   background: var(--navy);
   color: var(--papper);
-  border-radius: 999px;
-  font-size: 14px;
-  font-weight: 500;
+  border: 1px solid rgba(250, 246, 238, 0.16);
+  border-radius: 6px;
+  box-shadow: 0 14px 34px rgba(21, 38, 63, 0.28);
   transition: opacity 0.4s, transform 0.4s;
 }
+.float-cta__txt { display: flex; flex-direction: column; gap: 3px; }
+.float-cta__lab { font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sand); line-height: 1; }
+.float-cta__main { font-family: var(--serif); font-size: 25px; line-height: 1.05; }
 .float-cta.is-visible { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
 .float-cta__arrow {
-  width: 40px; height: 40px;
-  border-radius: 50%;
-  background: var(--guld);
+  width: 46px; height: 46px;
+  border-radius: 4px;
+  background: var(--papper);
   color: var(--navy);
+  transition: transform 0.3s ease-in-out;
   display: flex; align-items: center; justify-content: center;
   flex: 0 0 auto;
 }
 .float-cta__arrow svg { width: 14px; height: 14px; }
+@media (hover: hover) { .float-cta:hover .float-cta__arrow { transform: translateX(3px); } }
 
 /* ---------- Footer ---------- */
 .footer {
@@ -855,7 +860,7 @@ a.inline:hover { color: var(--guld); }
   .reveal { opacity: 1; transform: none; transition: none; }
   .imgr img { opacity: 1; transform: none; transition: none; }
   .hero img, .hero__top, .hero__mark { animation: none; }
-  .header, .float-cta, .burger span, .pill, .pill svg { transition: none; }
+  .header, .float-cta, .float-cta__arrow, .burger span, .pill, .pill svg { transition: none; }
   .timeline__dot, .timeline.is-drawn .timeline__line line { transition: none; }
 }
 
@@ -910,7 +915,8 @@ a.inline:hover { color: var(--guld); }
   .twocol__text { padding: 40px var(--gutter) 56px; min-height: 0; }
   .twocol__text .ingress { margin-top: 32px; }
   .acc summary { font-size: 17px; padding: 20px 0; }
-  .float-cta { min-width: 0; width: calc(100% - 32px); bottom: 16px; }
+  .float-cta { min-width: 0; width: calc(100% - 32px); bottom: 16px; height: 64px; padding-left: 18px; }
+  .float-cta__main { font-size: 23px; }
   .twocol--rev .twocol__media { order: -1; }
   .twocol__text--flow .prose { margin-top: 28px; }
   .quoteband { padding: 56px var(--gutter); }
